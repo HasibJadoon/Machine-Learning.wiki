@@ -1,1 +1,1 @@
-### # Think Stats: Probability and Statistics for Programmers
+### Think Stats: Probability and Statistics for Programmers
